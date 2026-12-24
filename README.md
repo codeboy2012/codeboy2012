@@ -1,16 +1,23 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**codeboy2012/codeboy2012** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm CodeBoy2012 👋
 
-Here are some ideas to get you started:
+**Student developer. Open source enthusiast. Breaking things, learning why, and building better tools.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<a href="https://freebuff.com/streak/50?ref=ref-4a833bdc-4d33-4512-b5a6-cdb94b9800a6&amp;via=streak_link"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/badge/Website-freebuff.com%2Fstreak%2F50%3Fref%3Dref--4a833bdc--4d33--4512--b5a6--cdb94b9800a6%26via%3Dstreak__link-181717.svg?logo=data%3Aimage%2Fsvg%2Bxml%2C%3Csvg+xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27+viewBox%3D%270+0+32+32%27%3E%3Cpath+d%3D%27M0+0h32v32H0z%27%2F%3E%3Cpath+fill%3D%27%2523fff%27+d%3D%27M8+8h16v4H12v12H8z%27%2F%3E%3Cpath+fill%3D%27%2523fff%27+d%3D%27M13+13h8v4h-4v7h-4z%27%2F%3E%3C%2Fsvg%3E&amp;variant=branded&amp;size=sm&amp;mode=dark&amp;label=Freebuff&amp;logoColor=none"><img alt="Website" src="https://www.shieldcn.dev/badge/Website-freebuff.com%2Fstreak%2F50%3Fref%3Dref--4a833bdc--4d33--4512--b5a6--cdb94b9800a6%26via%3Dstreak__link-181717.svg?logo=data%3Aimage%2Fsvg%2Bxml%2C%3Csvg+xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27+viewBox%3D%270+0+32+32%27%3E%3Cpath+d%3D%27M0+0h32v32H0z%27%2F%3E%3Cpath+fill%3D%27%2523fff%27+d%3D%27M8+8h16v4H12v12H8z%27%2F%3E%3Cpath+fill%3D%27%2523fff%27+d%3D%27M13+13h8v4h-4v7h-4z%27%2F%3E%3C%2Fsvg%3E&amp;variant=branded&amp;size=sm&amp;mode=light&amp;label=Freebuff&amp;logoColor=none"></picture></a>
+
+<a href="https://github.com/codeboy2012?tab=followers"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/github/followers/codeboy2012.svg?variant=secondary&amp;size=sm&amp;mode=dark"><img alt="GitHub Followers" src="https://www.shieldcn.dev/github/followers/codeboy2012.svg?variant=secondary&amp;size=sm&amp;mode=light"></picture></a> <a href="https://github.com/codeboy2012?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/github/user-stars/codeboy2012.svg?variant=secondary&amp;size=sm&amp;mode=dark"><img alt="GitHub Stars" src="https://www.shieldcn.dev/github/user-stars/codeboy2012.svg?variant=secondary&amp;size=sm&amp;mode=light"></picture></a> <a href="https://github.com/codeboy2012?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/badge/Repos-10-2563eb.svg?logo=github&amp;variant=secondary&amp;size=sm&amp;mode=dark"><img alt="Public Repos" src="https://www.shieldcn.dev/badge/Repos-10-2563eb.svg?logo=github&amp;variant=secondary&amp;size=sm&amp;mode=light"></picture></a>
+
+</div>
+
+## 🛠️ Skills & Technologies
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/badge/-Swift-F05138.svg?logo=swift&amp;variant=branded&amp;size=sm&amp;mode=dark"><img alt="Swift" src="https://www.shieldcn.dev/badge/-Swift-F05138.svg?logo=swift&amp;variant=branded&amp;size=sm&amp;mode=light"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/badge/-Bash-4EAA25.svg?logo=gnubash&amp;variant=branded&amp;size=sm&amp;mode=dark"><img alt="Bash" src="https://www.shieldcn.dev/badge/-Bash-4EAA25.svg?logo=gnubash&amp;variant=branded&amp;size=sm&amp;mode=light"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/badge/-TypeScript-3178C6.svg?logo=typescript&amp;variant=branded&amp;size=sm&amp;mode=dark"><img alt="TypeScript" src="https://www.shieldcn.dev/badge/-TypeScript-3178C6.svg?logo=typescript&amp;variant=branded&amp;size=sm&amp;mode=light"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/badge/-Next.js-000000.svg?logo=nextdotjs&amp;variant=branded&amp;size=sm&amp;mode=dark"><img alt="Next.js" src="https://www.shieldcn.dev/badge/-Next.js-000000.svg?logo=nextdotjs&amp;variant=branded&amp;size=sm&amp;mode=light"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/badge/-PostgreSQL-4169E1.svg?logo=postgresql&amp;variant=branded&amp;size=sm&amp;mode=dark"><img alt="PostgreSQL" src="https://www.shieldcn.dev/badge/-PostgreSQL-4169E1.svg?logo=postgresql&amp;variant=branded&amp;size=sm&amp;mode=light"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/badge/-Prisma-2D3748.svg?logo=prisma&amp;variant=branded&amp;size=sm&amp;mode=dark"><img alt="Prisma" src="https://www.shieldcn.dev/badge/-Prisma-2D3748.svg?logo=prisma&amp;variant=branded&amp;size=sm&amp;mode=light"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/badge/-React-61DAFB.svg?logo=react&amp;variant=branded&amp;size=sm&amp;mode=dark"><img alt="React" src="https://www.shieldcn.dev/badge/-React-61DAFB.svg?logo=react&amp;variant=branded&amp;size=sm&amp;mode=light"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/badge/-Zod-3E67B1.svg?logo=zod&amp;variant=branded&amp;size=sm&amp;mode=dark"><img alt="Zod" src="https://www.shieldcn.dev/badge/-Zod-3E67B1.svg?logo=zod&amp;variant=branded&amp;size=sm&amp;mode=light"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/badge/-Playwright-2EAD33.svg?logo=playwright&amp;variant=branded&amp;size=sm&amp;mode=dark"><img alt="Playwright" src="https://www.shieldcn.dev/badge/-Playwright-2EAD33.svg?logo=playwright&amp;variant=branded&amp;size=sm&amp;mode=light"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/badge/-ESLint-4B32C3.svg?logo=eslint&amp;variant=branded&amp;size=sm&amp;mode=dark"><img alt="ESLint" src="https://www.shieldcn.dev/badge/-ESLint-4B32C3.svg?logo=eslint&amp;variant=branded&amp;size=sm&amp;mode=light"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/badge/-Husky-3B82F6.svg?logo=husky&amp;variant=branded&amp;size=sm&amp;mode=dark"><img alt="Husky" src="https://www.shieldcn.dev/badge/-Husky-3B82F6.svg?logo=husky&amp;variant=branded&amp;size=sm&amp;mode=light"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/badge/-lint--staged-F05032.svg?logo=git&amp;variant=branded&amp;size=sm&amp;mode=dark"><img alt="lint-staged" src="https://www.shieldcn.dev/badge/-lint--staged-F05032.svg?logo=git&amp;variant=branded&amp;size=sm&amp;mode=light"></picture>
+
+## 📦 Top Repositories
+
+<a href="https://github.com/codeboy2012/PwEevee"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/github/stars/codeboy2012/PwEevee.svg?variant=secondary&amp;size=sm&amp;mode=dark"><img alt="PwEevee ⭐ 67" src="https://www.shieldcn.dev/github/stars/codeboy2012/PwEevee.svg?variant=secondary&amp;size=sm&amp;mode=light"></picture></a>
+
+---
+
+<sub>Badges generated with [shieldcn](https://shieldcn.dev/gen/profile)</sub>
